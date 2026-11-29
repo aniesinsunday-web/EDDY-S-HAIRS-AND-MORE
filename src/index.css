@@ -1,0 +1,99 @@
+/* Global Design System & Variables matching Reference Style for Eddy's Hairs & More */
+:root {
+  /* Colors inspired by the reference design */
+  --bg-main: #fff6f8;
+  --bg-surface: #ffffff;
+  --bg-soft-pink: #fdecf3;
+  --bg-hero-wave: #fce6ee;
+  --bg-card: #ffffff;
+  --bg-card-alt: #fdf0f5;
+
+  /* Primary Brand Colors */
+  --primary-pink: #d81b60;
+  --primary-pink-hover: #b8134f;
+  --primary-pink-light: #fbe4ee;
+  --pink-glow: rgba(216, 27, 96, 0.25);
+
+  /* Deep Plum / Royal Purple Accents */
+  --deep-plum: #2c1445;
+  --deep-plum-hover: #3f1d63;
+  --deep-plum-card: #451b6e;
+  --deep-plum-footer: #210d35;
+  --deep-plum-text: #2c1445;
+
+  /* Typography Colors */
+  --text-main: #2c1445;
+  --text-body: #554862;
+  --text-muted: #887a95;
+  --text-white: #ffffff;
+
+  /* Borders & Shadows */
+  --border-light: #f7d6e2;
+  --border-subtle: #fae4ed;
+  --border-card: #f3dce6;
+  --shadow-card: 0 8px 24px rgba(216, 27, 96, 0.08);
+  --shadow-hover: 0 12px 32px rgba(44, 20, 69, 0.12);
+  --shadow-button: 0 4px 14px rgba(216, 27, 96, 0.3);
+
+  /* Fonts */
+  --font-script: 'Great Vibes', cursive;
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  /* Transitions & Radii */
+  --transition: all 0.28s ease;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: var(--bg-main);
+  color: var(--text-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-body);
+  line-height: 1.6;
+  background-color: var(--bg-main);
+  color: var(--text-body);
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+/* Layout Utilities */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.text-center {
+  text-align: center;
+}
