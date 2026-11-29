@@ -60,6 +60,8 @@ html {
   background-color: var(--bg-main);
   color: var(--text-body);
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  width: 100%;
 }
 
 body {
@@ -68,6 +70,8 @@ body {
   background-color: var(--bg-main);
   color: var(--text-body);
   overflow-x: hidden;
+  width: 100%;
+  position: relative;
 }
 
 img {
