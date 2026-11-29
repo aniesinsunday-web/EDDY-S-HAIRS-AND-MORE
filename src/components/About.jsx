@@ -33,7 +33,7 @@ export default function About({ onBookClick }) {
         {/* Section Header with Decorative Flourish */}
         <div className="section-title-wrap text-center">
           <h2 className="reference-section-title">
-            <span className="flourish">༺</span> About Our Sanctuary <span className="flourish">༻</span>
+            <span className="flourish">༺</span> About Our Service <span className="flourish">༻</span>
           </h2>
           <p className="reference-section-subtitle">
             Where your natural beauty is celebrated and every crown is treated with royal precision.
